@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>ИИ для спортивного блока · fuse8</title>
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="ИИ на данных спортивного блока: что мы видим, прототипы сводки, чата и действий и как начать с малого.">
+  <meta property="og:title" content="ИИ для спортивного блока · fuse8">
+  <meta property="og:description" content="ИИ на данных спортивного блока: что мы видим, прототипы сводки, чата и действий и как начать с малого.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="ds/fuse8-design-system-8aba728b-49ca-4f28-970c-cfac31e43d8e/styles.css">
+  <script src="ds/fuse8-design-system-8aba728b-49ca-4f28-970c-cfac31e43d8e/_ds_bundle.js"></script>
+  <style>html,body{margin:0;background:#fff}a{color:#0d0d0d;text-decoration:none}a:hover{color:#333}</style>
+</helmet>
+<template id="__bundler_thumbnail"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#ffd400"></rect><text x="50" y="62" text-anchor="middle" font-family="sans-serif" font-weight="800" font-size="30" fill="#0d0d0d">f8</text></svg></template>
+<sc-if value="{{ isMobile }}" hint-placeholder-val="{{ true }}">
+  <dc-import name="UniversalMobile" telegram-href="{{ telegramHref }}" style="width:100%" hint-size="100%,100vh"></dc-import>
+</sc-if>
+<sc-if value="{{ isDesktop }}" hint-placeholder-val="{{ false }}">
+  <dc-import name="UniversalDesktop" live-iframes="{{ liveIframes }}" telegram-href="{{ telegramHref }}" hint-size="100%,100vh"></dc-import>
+</sc-if>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;liveIframes&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Прототипы&quot;},&quot;telegramHref&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://t.me/venicepeace&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  state = { w: typeof window !== 'undefined' ? window.innerWidth : 375 };
+  componentDidMount() { this.onR = () => this.setState({ w: window.innerWidth }); window.addEventListener('resize', this.onR); }
+  componentWillUnmount() { window.removeEventListener('resize', this.onR); }
+  renderVals() {
+    const m = this.state.w < 960;
+    return { isMobile: m, isDesktop: !m, liveIframes: !!this.props.liveIframes, telegramHref: this.props.telegramHref ?? 'https://t.me/venicepeace' };
+  }
+}
+</script>
+</body>
+</html>

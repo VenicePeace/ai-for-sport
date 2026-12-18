@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="ds/fuse8-design-system-8aba728b-49ca-4f28-970c-cfac31e43d8e/styles.css">
+  <script src="ds/fuse8-design-system-8aba728b-49ca-4f28-970c-cfac31e43d8e/_ds_bundle.js"></script>
+  <script src="./live.js"></script>
+  <style>html{scroll-behavior:smooth}html,body{margin:0;background:#fff}a{color:#0d0d0d;text-decoration:none}a:hover{color:#333}</style>
+</helmet>
+<div ref="{{ rootRef }}" style="width:100%;max-width:480px;margin:0 auto;background:#fff;color:#0d0d0d;font-family:var(--font-body);overflow-x:clip">
+
+  <header style="background:#fff;border-bottom:2px solid #e5e5e5;display:flex;align-items:center;padding:10px 20px;height:64px;box-sizing:border-box">
+    <a href="#top" style="display:block"><img src="assets/fuse8-on-yellow.png" alt="fuse8" style="width:72px;height:36px;display:block"></a>
+  </header>
+
+  <section id="top" data-screen-label="00 Заход" style="padding:32px 20px max(72px, 12svh);background:rgba(255,212,0,0.12);min-height:calc(100svh - 64px);box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:24px">
+    <div style="max-width:100%;display:flex;flex-direction:column;gap:12px">
+      <div style="display:flex;align-items:center;gap:10px;padding-left:50px">
+        <div style="font-size:14px;font-weight:700">Вениамин</div>
+        <div style="font-size:12px;color:#6b6b6b" data-letter-status="">директор по развитию fuse8</div>
+      </div>
+      <div style="display:flex;align-items:flex-end;gap:10px">
+        <img src="assets/venya-480.png" alt="Вениамин Мустафин" style="width:40px;height:40px;border-radius:50%;object-fit:cover;display:block;flex:0 0 auto">
+        <div style="display:flex;flex-direction:column;gap:6px;min-width:0">
+          <div data-bubble="" style="opacity:0;align-self:flex-start;max-width:100%;box-sizing:border-box;background:#fff;color:#0d0d0d;font-weight:600;padding:12px 14px;border-radius:18px;font-size:16px;line-height:1.45;text-wrap:pretty">Добрый день!</div>
+          <div data-bubble="" style="opacity:0;align-self:flex-start;max-width:100%;box-sizing:border-box;background:#fff;color:#1a1a1a;font-weight:400;padding:12px 14px;border-radius:18px;font-size:16px;line-height:1.45;text-wrap:pretty">Я Вениамин, директор по развитию fuse8. Мы делаем цифровые и ИИ-решения для спортивных клубов и академий.</div>
+          <div data-bubble="" style="opacity:0;align-self:flex-start;max-width:100%;box-sizing:border-box;background:#fff;color:#1a1a1a;font-weight:400;padding:12px 14px;border-radius:18px 18px 18px 4px;font-size:16px;line-height:1.45;text-wrap:pretty">Хотим поделиться тем, что видим в спортивных блоках, и показать, как ИИ может работать на ваших данных: подсвечивать изменения по игрокам, объяснять их и снимать рутину. Ниже — наши наблюдения, прототипы и варианты внедрения.</div>
+        </div>
+      </div>
+    </div>
+    <div data-letter-cta="" style="opacity:0;padding-left:50px;display:flex"><a href="#observe" aria-label="Листать вниз" style="width:48px;height:48px;display:flex;align-items:center;justify-content:center;border:2px solid #0d0d0d;color:#0d0d0d"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14"></path><path d="m19 12-7 7-7-7"></path></svg></a></div>
+  </section>
+
+  <section id="observe" data-screen-label="01 Что видим" style="padding:40px 20px;display:flex;flex-direction:column;gap:24px">
+    <h2 style="margin:0;font-size:36px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase">Что мы видим</h2>
+    <p style="margin:-8px 0 0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">Спортивные блоки клубов и академий часто сталкиваются с похожими проблемами.</p>
+    <div style="display:flex;flex-direction:column">
+      <div style="padding:16px 0;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:6px">
+        <div style="font-size:19px;font-weight:800;line-height:1.2;letter-spacing:-0.02em">Данные разбросаны</div>
+        <p style="margin:0;font-size:16px;line-height:1.45;color:#333;text-wrap:pretty">Статистика, трекеры, тесты, отчёты тренеров, медицина. Их заполняют разные люди в разных разделах или системах, свести всё вручную почти невозможно.</p>
+      </div>
+      <div style="padding:16px 0;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:6px">
+        <div style="font-size:19px;font-weight:800;line-height:1.2;letter-spacing:-0.02em">Аналитик — узкое место</div>
+        <p style="margin:0;font-size:16px;line-height:1.45;color:#333;text-wrap:pretty">Аналитики тратят драгоценное время на сведение информации, а не на принятие решений на основе данных.</p>
+      </div>
+      <div style="padding:16px 0;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:6px">
+        <div style="font-size:19px;font-weight:800;line-height:1.2;letter-spacing:-0.02em">Тренер в рутине</div>
+        <p style="margin:0;font-size:16px;line-height:1.45;color:#333;text-wrap:pretty">Отчёты, переносы тренировок, подготовка к разговору с игроком. Это время не идёт на работу с командой.</p>
+      </div>
+      <div style="padding:16px 0;border-top:2px solid #e5e5e5;border-bottom:2px solid #e5e5e5;display:flex;flex-direction:column;gap:6px">
+        <div style="font-size:19px;font-weight:800;line-height:1.2;letter-spacing:-0.02em">Руководитель видит цифры, а не причины</div>
+        <p style="margin:0;font-size:16px;line-height:1.45;color:#333;text-wrap:pretty">В отчётах видно, что показатели игрока упали или выросли. А почему: травма, нагрузка, смена позиции — приходится отдельно выяснять у тренеров и аналитиков.</p>
+      </div>
+    </div>
+    <p style="margin:0;font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-0.03em;text-transform:uppercase;text-wrap:balance">ИИ можно добавить к тому, что уже работает: он возьмёт на себя рутину и поможет понять, что происходит с игроками.</p>
+  </section>
+
+  <section id="scenarios" data-screen-label="02 Сценарии" style="padding:48px 20px 0;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:10px">
+    <h2 style="margin:0;font-size:36px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase">Сценарии</h2>
+    <p style="margin:0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">Как ИИ может помогать аналитику, руководителю и тренеру.</p>
+  </section>
+  <section id="summary" data-screen-label="04 ИИ-сводка" style="padding:40px 20px;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#6b6b6b;margin-bottom:-12px">Аналитику</div>
+    <h2 style="margin:0;font-size:26px;font-weight:800;line-height:1.05;letter-spacing:-0.03em;text-transform:uppercase;text-wrap:balance">Подсветить, что изменилось у игрока</h2>
+    <p style="margin:0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">Все данные об игроке — в одной истории. ИИ сводит статистику, отчёты тренеров и медицинские записи и объясняет, что происходит с игроком.</p>
+
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div ref="{{ demoRef }}" style="position:relative;width:100%;max-width:360px;align-self:center;aspect-ratio:392/782;overflow:hidden;background:#fff">
+        <sc-if value="{{ demoOn }}" hint-placeholder-val="{{ false }}">
+            <iframe ref="{{ demoFrame }}" src="summary-demo-mobile.html" title="Демо ИИ-сводки" scrolling="no" style="position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;background:#fff"></iframe>
+          </sc-if>
+      </div>
+    </div>
+    <div style="width:100%;max-width:360px;align-self:center;display:flex;flex-direction:column;gap:12px">
+      <p style="margin:0;font-size:15px;line-height:1.4;color:#6b6b6b;text-wrap:pretty">Интерактивный прототип лучше смотреть с компьютера</p>
+      <x-import component-from-global-scope="Fuse8DesignSystem_8aba72.Button" variant="primary" size="lg" block="{{ true }}" on-click="{{ copySummary }}" hint-size="100%,56px">{{ copySummaryLabel }}</x-import>
+    </div>
+
+    <p style="margin:0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty"><strong style="color:#0d0d0d">Руководителю — дайджест раз в неделю:</strong> ту же сводку можно получать раз в неделю в мессенджер. Руководитель может выбрать себе игроков, про которых будет получать еженедельный дайджест. Подходит для отслеживания талантов или результатов ключевых игроков.</p>
+
+    <div style="display:flex;justify-content:center;padding:8px 0">
+      <div data-dg-phone="" style="width:300px;border:10px solid #0d0d0d;border-radius:44px;background:#eef0f2;overflow:hidden;display:flex;flex-direction:column">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:10px 22px 6px;font-size:13px;font-weight:600;background:#fff">
+          <span>07:30</span>
+          <span style="width:72px;height:20px;border-radius:12px;background:#0d0d0d"></span>
+          <span style="font-size:11px">5G</span>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;padding:8px 14px 12px;background:#fff;border-bottom:1px solid #e2e2e2">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#2f6fe4" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m15 18-6-6 6-6"></path></svg>
+          <div style="width:36px;height:36px;border-radius:50%;background:#111;display:flex;align-items:center;justify-content:center;flex:0 0 auto">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="#2bb35a"><path d="M12 2l2.4 7.6L22 12l-7.6 2.4L12 22l-2.4-7.6L2 12l7.6-2.4z"></path></svg>
+          </div>
+          <div style="display:flex;flex-direction:column">
+            <div style="font-size:15px;font-weight:700">ИИ-сводка</div>
+            <div style="font-size:12px;color:#888">бот academy</div>
+          </div>
+        </div>
+        <div style="position:relative;padding:14px 10px 16px;display:flex;flex-direction:column;gap:8px">
+          <div style="align-self:center;font-size:11px;color:#6b6b6b;background:#dfe3e7;padding:3px 10px;border-radius:10px">Сегодня</div>
+          <div data-dg="typing" style="display:none;position:absolute;left:10px;top:44px;background:#fff;border-radius:16px 16px 16px 4px;padding:12px 14px;align-items:center;gap:10px;font-size:13px;color:#888"><span style="display:flex;gap:4px"><span data-dot="" style="width:6px;height:6px;border-radius:50%;background:#888"></span><span data-dot="" style="width:6px;height:6px;border-radius:50%;background:#888"></span><span data-dot="" style="width:6px;height:6px;border-radius:50%;background:#888"></span></span>ИИ-сводка печатает</div>
+          <div data-dg="msg" style="background:#fff;border-radius:16px 16px 16px 4px;padding:12px;display:flex;flex-direction:column;gap:10px">
+            <div style="display:flex;flex-direction:column;gap:2px">
+              <div style="font-size:14px;font-weight:700">Сводка по академии за неделю</div>
+              <div style="font-size:12px;color:#888">Первенство U-17 · 2026</div>
+            </div>
+            <sc-for list="{{ digest }}" as="d" hint-placeholder-count="3">
+              <div data-dg="card" style="border-radius:8px;padding:10px;display:flex;flex-direction:column;gap:6px;background:{{ d.bg }};border:{{ d.border }}">
+                <div style="display:flex;align-items:center;gap:6px;font-size:11px;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:{{ d.fg }}"><span style="width:6px;height:6px;border-radius:50%;background:{{ d.fg }}"></span>{{ d.label }}</div>
+                <div style="font-size:14px;font-weight:600;color:#2f6fe4">{{ d.name }} <span style="font-weight:400;color:#777;font-size:12px">{{ d.meta }}</span></div>
+                <div style="font-size:13px;line-height:1.4;color:#1a1a1a">{{ d.text }}</div>
+              </div>
+            </sc-for>
+            <div style="align-self:flex-end;font-size:11px;color:#a3a3a3">07:30</div>
+          </div>
+          <div data-dg="btns" style="display:grid;grid-template-columns:1fr 1fr;gap:6px">
+            <div style="background:#fff;border-radius:10px;padding:9px;text-align:center;font-size:13px;font-weight:600;color:#2f6fe4">Открыть сводку</div>
+            <div style="background:#fff;border-radius:10px;padding:9px;text-align:center;font-size:13px;font-weight:600;color:#2f6fe4">Почему?</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section id="chat" data-screen-label="05 ИИ-чат" style="padding:40px 20px;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#6b6b6b;margin-bottom:-12px">Аналитику и руководству</div>
+    <h2 style="margin:0;font-size:26px;font-weight:800;line-height:1.05;letter-spacing:-0.03em;text-transform:uppercase;text-wrap:balance">Спросить своими словами</h2>
+    <p style="margin:0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">Если хочется разобраться, нажимаете «Почему?» в сводке или спрашиваете своими словами. Чат отвечает только по вашим данным, у каждого ответа есть источник.</p>
+<p style="margin:0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">Руководство спрашивает так же: «Кто из игроков основы просел за месяц?», «Подготовь меня к разговору с тренером U-17».</p>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div style="padding:12px 14px;border:2px solid #0d0d0d;font-size:16px;font-weight:600">«Отчёт по игроку за месяц»</div>
+      <div style="padding:12px 14px;border:2px solid #0d0d0d;font-size:16px;font-weight:600">«Подготовь меня к разговору с ним»</div>
+      <div style="padding:12px 14px;border:2px solid #0d0d0d;font-size:16px;font-weight:600">«Кто вырос и кто просел за октябрь?»</div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div ref="{{ chatRef }}" style="position:relative;width:100%;max-width:360px;align-self:center;aspect-ratio:390/800;overflow:hidden;background:#fff">
+          <sc-if value="{{ demoOn }}" hint-placeholder-val="{{ false }}">
+            <iframe ref="{{ chatFrame }}" src="chat-demo-mobile.html" title="Демо ИИ-чата" scrolling="no" style="position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:none;background:#fff"></iframe>
+          </sc-if>
+        </div>
+    </div>
+    <div style="width:100%;max-width:360px;align-self:center;display:flex;flex-direction:column;gap:12px">
+      <p style="margin:0;font-size:15px;line-height:1.4;color:#6b6b6b;text-wrap:pretty">Интерактивный прототип лучше смотреть с компьютера</p>
+      <x-import component-from-global-scope="Fuse8DesignSystem_8aba72.Button" variant="primary" size="lg" block="{{ true }}" on-click="{{ copyChat }}" hint-size="100%,56px">{{ copyChatLabel }}</x-import>
+    </div>
+  </section>
+
+  <section id="actions" data-screen-label="05.5 Действия" style="background:#0d0d0d;color:#fff;padding:40px 20px;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#8f8f8f;margin-bottom:-12px">Тренеру</div>
+    <h2 style="margin:0;font-size:26px;font-weight:800;line-height:1.05;letter-spacing:-0.03em;text-transform:uppercase;text-wrap:balance">Снять рутину</h2>
+    <p style="margin:0;font-size:17px;line-height:1.45;color:#d6d6d6;text-wrap:pretty">ИИ не только отвечает, но и делает рутину в системе: по просьбе тренера, от его имени и с подтверждением. Можно написать или надиктовать голосом.</p>
+    <div style="display:flex;flex-direction:column;gap:8px">
+      <div style="padding:12px 14px;border:2px solid #fff;font-size:16px;font-weight:600">«Перенеси тренировку 20.09 и поставь выходной»</div>
+      <div style="padding:12px 14px;border:2px solid #fff;font-size:16px;font-weight:600">«Запиши отчёт по игроку» — голосом, прямо после тренировки</div>
+      <div style="padding:12px 14px;border:2px solid #fff;font-size:16px;font-weight:600">«Собери микроцикл на неделю до игры с учётом уже сделанного»</div>
+      <div style="padding:12px 14px;border:2px solid #fff;font-size:16px;font-weight:600">«Заведи тесты для команды»</div>
+    </div>
+  </section>
+
+  <section id="tools" data-screen-label="05.7 Варианты внедрения" style="background:#fff;color:#0d0d0d;border-top:2px solid #e5e5e5;padding:40px 20px;display:flex;flex-direction:column;gap:24px">
+    <div style="display:flex;align-items:flex-start;gap:14px">
+      
+      <div style="display:flex;flex-direction:column;gap:16px"><h2 style="margin:0;font-size:36px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase">Два варианта внедрения</h2><p style="margin:0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">Оба варианта решают одни и те же задачи. Отличаются тем, насколько глубоко ИИ интегрирован в систему.</p></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:10px">
+      <div style="background:#0d0d0d;color:#fff;border:2px solid #0d0d0d;padding:20px;display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#a3a3a3">Вариант 1 · от 2–3 недель</div><div style="font-size:26px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase;text-wrap:balance">ИИ-ассистент поверх системы</div><div style="display:flex;flex-direction:column"><div style="padding:10px 0;border-top:2px solid #333;font-size:15px;line-height:1.4;color:#d6d6d6;text-wrap:pretty">Любая LLM подключается к системе по MCP: российская или та, которую допускает служба безопасности</div><div style="padding:10px 0;border-top:2px solid #333;font-size:15px;line-height:1.4;color:#d6d6d6;text-wrap:pretty">Каждый работает с системой через свою LLM: собирает сводки, настраивает еженедельные и любые другие задачи, достаёт данные, вносит изменения</div><div style="padding:10px 0;border-top:2px solid #333;font-size:15px;line-height:1.4;color:#d6d6d6;text-wrap:pretty">Использование проактивное: каждый настраивает его под себя</div><div style="padding:10px 0;border-top:2px solid #333;font-size:15px;line-height:1.4;color:#d6d6d6;text-wrap:pretty">Интерфейс системы не меняется. Так сейчас делаем в FFM</div></div></div>
+      <div style="background:#ffd400;color:#0d0d0d;border:2px solid #ffd400;padding:20px;display:flex;flex-direction:column;gap:12px"><div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#5c4b00">Вариант 2 · сроки оцениваются отдельно</div><div style="font-size:26px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase;text-wrap:balance">ИИ внутри продукта</div><div style="display:flex;flex-direction:column"><div style="padding:10px 0;border-top:2px solid rgba(13,13,13,0.2);font-size:15px;line-height:1.4;color:#1a1a1a;text-wrap:pretty">ИИ встроен в саму систему и работает одинаково для всех</div><div style="padding:10px 0;border-top:2px solid rgba(13,13,13,0.2);font-size:15px;line-height:1.4;color:#1a1a1a;text-wrap:pretty">Клуб получает единую интерпретацию данных: сводка, объяснения, дайджест у всех одни и те же</div><div style="padding:10px 0;border-top:2px solid rgba(13,13,13,0.2);font-size:15px;line-height:1.4;color:#1a1a1a;text-wrap:pretty">Меньше человеческого фактора</div><div style="padding:10px 0;border-top:2px solid rgba(13,13,13,0.2);font-size:15px;line-height:1.4;color:#1a1a1a;text-wrap:pretty">ИИ становится частью продукта, а не личным инструментом отдельного сотрудника</div></div></div>
+    </div>
+    <p style="margin:0;font-size:19px;font-weight:700;line-height:1.35;color:#0d0d0d;text-wrap:pretty">Можно начать с первого и перейти ко второму, когда станет понятно, как люди этим пользуются.</p>
+  </section>
+
+  <section id="principles" data-screen-label="06 Как мы это видим" style="padding:40px 20px;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:24px">
+    <h2 style="margin:0;font-size:36px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase">Как мы это видим</h2>
+    <p style="margin:-8px 0 0;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">Несколько принципов, на которых это построено.</p>
+    <div style="display:flex;flex-direction:column">
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:2px solid #e5e5e5">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"></path><circle cx="12" cy="12" r="3"></circle></svg>
+        <div style="font-size:17px;font-weight:600;line-height:1.35">ИИ — лишь помощник, который упрощает систематизацию данных. Решения принимают люди</div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:2px solid #e5e5e5">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto"><rect width="18" height="11" x="3" y="11" rx="2"></rect><path d="M7 11V7a5 5 0 0 1 10 0v4"></path></svg>
+        <div style="font-size:17px;font-weight:600;line-height:1.35">Работает в рамках прав пользователя. Меняет что-то в системе только по его просьбе и с подтверждением</div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:2px solid #e5e5e5">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto"><circle cx="12" cy="12" r="10"></circle><path d="m4.9 4.9 14.2 14.2"></path></svg>
+        <div style="font-size:17px;font-weight:600;line-height:1.35">Нет данных — так и говорит, ничего не придумывает</div>
+      </div>
+      <div style="display:flex;gap:16px;align-items:flex-start;padding:16px 0;border-top:2px solid #e5e5e5;border-bottom:2px solid #e5e5e5">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:0 0 auto"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path></svg>
+        <div style="font-size:17px;font-weight:600;line-height:1.35">Модель выбираете вы: российская или в вашем контуре, данные можно оставить в России</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" data-screen-label="03 Опыт: FFM" style="padding:40px 20px;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#6b6b6b;margin-bottom:-12px">Наш опыт</div>
+    <h2 style="margin:0;font-size:28px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase;text-wrap:balance">Платформа FFM в процессе пилотирования</h2>
+    <div style="display:flex;flex-direction:column;gap:12px;font-size:17px;line-height:1.45;color:#333;text-wrap:pretty">
+      <p style="margin:0">Для Молодёжной футбольной лиги Казахстана с нуля сделали платформу для развития игроков: тренировочный процесс, таланты, трекеры, статистика, сравнение. Сейчас ей пользуются и за пределами лиги: академии профессиональных клубов и взрослые команды.</p>
+      
+      <p style="margin:0">Сейчас подключаем к FFM ИИ-ассистента по первому варианту. Первое, о чём попросили пользователи, — снять рутину, а не аналитика:</p><div style="display:flex;flex-direction:column;gap:8px"><div style="padding:10px 12px;border:2px solid #0d0d0d;font-size:15px;font-weight:600">«Перенеси тренировку»</div><div style="padding:10px 12px;border:2px solid #0d0d0d;font-size:15px;font-weight:600">«Заполни отчёт по игроку»</div><div style="padding:10px 12px;border:2px solid #0d0d0d;font-size:15px;font-weight:600">«Подготовь меня к встрече со спортсменом»</div></div>
+    </div>
+    <div style="display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -20px;padding:0 20px">
+      <div style="flex:0 0 280px;height:180px;scroll-snap-align:start;position:relative"><img src="assets/ffm/ffm-stats.png" alt="Платформа ФФМ: статистика" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;display:block"></div>
+      <div style="flex:0 0 280px;height:180px;scroll-snap-align:start;position:relative"><img src="assets/ffm/ffm-calendar.png" alt="Платформа ФФМ: календарь" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:left top;display:block"></div>
+      <div style="flex:0 0 280px;height:180px;scroll-snap-align:start;position:relative"><img src="assets/ffm/ffm-training.png" alt="Платформа ФФМ: тренировка" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;display:block"></div>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <div data-chain="" style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:2px solid #e5e5e5;font-size:16px;font-weight:600">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>методология
+      </div>
+      <div data-chain="" style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:2px solid #e5e5e5;font-size:16px;font-weight:600">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg>отчеты и оценки
+      </div>
+      <div data-chain="" style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:2px solid #e5e5e5;font-size:16px;font-weight:600">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 13 5.2 3.5a.5.5 0 0 0 .8-.4V7.9a.5.5 0 0 0-.8-.4L16 10.5"></path><rect x="2" y="6" width="14" height="12" rx="2"></rect></svg>камеры
+      </div>
+      <div data-chain="" style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:2px solid #e5e5e5;font-size:16px;font-weight:600">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="6"></circle><path d="M12 10v2l1 1"></path><path d="m16.1 7.7-.8-4.1a2 2 0 0 0-2-1.6h-2.6a2 2 0 0 0-2 1.6l-.8 4.1"></path><path d="m7.9 16.4.8 4a2 2 0 0 0 2 1.6h2.7a2 2 0 0 0 2-1.6l.8-4"></path></svg>трекеры
+      </div>
+      <div data-chain="" style="display:flex;align-items:center;gap:14px;padding:12px 0;border-top:2px solid #e5e5e5;font-size:16px;font-weight:600">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2h4"></path><path d="M12 14l3-3"></path><circle cx="12" cy="14" r="8"></circle></svg>тесты
+      </div>
+      <div data-chain="ai" style="display:flex;align-items:center;gap:14px;padding:14px 16px;margin:0 -16px;background:#ffd400;font-size:16px;font-weight:800;text-transform:uppercase;letter-spacing:0.12em">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2z"></path></svg>ИИ
+      </div>
+    </div>
+  </section>
+
+  <section id="about" data-screen-label="01 Мы fuse8" style="padding:40px 20px;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:24px">
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <h2 style="margin:0;font-size:36px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase">Мы fuse8</h2>
+      <p style="margin:0;font-size:18px;line-height:1.4;color:#333">Разрабатываем цифровые и AI-решения для спорта.</p>
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <div style="padding:16px 0;border-top:2px solid #e5e5e5;display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:baseline">
+        <div style="font-size:30px;font-weight:800;letter-spacing:-0.03em">25 лет</div>
+        <div style="font-size:16px;line-height:1.35;color:#333">разрабатываем сложные цифровые системы</div>
+      </div>
+      <div style="padding:16px 0;border-top:2px solid #e5e5e5;display:grid;grid-template-columns:96px minmax(0,1fr);gap:16px;align-items:baseline">
+        <div style="font-size:30px;font-weight:800;letter-spacing:-0.03em">№1</div>
+        <div style="font-size:16px;line-height:1.35;color:#333">по разработке цифровых сервисов для спорта и фитнеса по версии РР 2025 года</div>
+      </div>
+      <div style="padding:16px 0;border-top:2px solid #e5e5e5;border-bottom:2px solid #e5e5e5;display:flex;flex-direction:column;gap:8px">
+        <div style="font-size:30px;font-weight:800;letter-spacing:-0.03em">Признание рынка</div>
+        <div style="font-size:16px;line-height:1.35;color:#333">С проектом для Молодежной футбольной лиги Казахстана получили признание рынка на различных премиях и конкурсах</div>
+      </div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:12px;padding-top:8px">
+      <div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#6b6b6b">С кем работали</div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;border-top:2px solid #e5e5e5;border-left:2px solid #e5e5e5">
+      <sc-for list="{{ logos }}" as="logo" hint-placeholder-count="0">
+        <div style="height:112px;display:flex;align-items:center;justify-content:center;border-right:2px solid #e5e5e5;border-bottom:2px solid #e5e5e5;padding:16px">
+          <img src="{{ logo.src }}" alt="{{ logo.name }}" style="max-height:64px;max-width:80%;object-fit:contain;display:block">
+        </div>
+      </sc-for>
+    </div>
+    </div>
+  </section>
+
+  <section id="pilot" data-screen-label="07 Предложение" style="padding:40px 20px;border-top:2px solid #e5e5e5;display:flex;flex-direction:column;gap:24px">
+    <h2 style="margin:0;font-size:36px;font-weight:800;line-height:1;letter-spacing:-0.03em;text-transform:uppercase">Предложение</h2>
+    <p style="margin:0;font-size:20px;font-weight:600;line-height:1.35;text-wrap:pretty">Можно начать с любого варианта. После каждого этапа вместе решаем, идти ли дальше.</p>
+    <sc-for list="{{ pilotSteps }}" as="ps" hint-placeholder-count="2">
+      <div style="background:{{ ps.bg }};color:{{ ps.fg }};padding:20px;display:flex;flex-direction:column;gap:14px;border:2px solid #0d0d0d">
+        <div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px">
+          <div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:{{ ps.muted }}">{{ ps.k }}</div>
+          <div style="font-size:15px;font-weight:700">{{ ps.term }}</div>
+        </div>
+        <div style="font-size:24px;font-weight:800;line-height:1.05;letter-spacing:-0.03em;text-transform:uppercase">{{ ps.title }}</div>
+        <div style="display:flex;flex-direction:column">
+          <sc-for list="{{ ps.items }}" as="it" hint-placeholder-count="3">
+            <div style="padding:10px 0;border-top:2px solid {{ ps.line }};font-size:16px;line-height:1.4">{{ it }}</div>
+          </sc-for>
+        </div>
+      </div>
+    </sc-for>
+  </section>
+
+  <section id="contacts" data-screen-label="08 Контакты" style="padding:40px 20px 48px;background:#0d0d0d;color:#fff;display:flex;flex-direction:column;gap:24px">
+    <div style="font-size:12px;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:#8f8f8f">Контакты</div>
+    <div style="display:flex;gap:16px;align-items:center">
+      <img src="assets/venya-480.png" alt="Вениамин Мустафин" style="width:88px;height:88px;flex:0 0 auto;border-radius:50%;object-fit:cover;display:block">
+      <div style="display:flex;flex-direction:column;gap:4px">
+        <div style="font-size:24px;font-weight:800;letter-spacing:-0.03em;text-transform:uppercase;line-height:1">Вениамин Мустафин</div>
+        <div style="font-size:15px;color:#d6d6d6">директор по развитию fuse8</div>
+      </div>
+    </div>
+    <a href="{{ telegramHref }}" target="_blank" style="display:block">
+      <x-import component-from-global-scope="Fuse8DesignSystem_8aba72.Button" variant="primary" size="lg" block="{{ true }}" hint-size="100%,56px">Написать в Telegram</x-import>
+    </a>
+    <a href="mailto:benjamin.mustafin@fuse8.ru" style="font-size:20px;font-weight:800;color:#ffd400;word-break:break-all">benjamin.mustafin@fuse8.ru</a>
+    <a href="https://fuse8.ru/documents/presentation" target="_blank" style="font-size:15px;color:#d6d6d6;padding-top:16px;border-top:2px solid #333;display:flex;justify-content:space-between;align-items:center">Общая презентация fuse8<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></a>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:375,&quot;height&quot;:812},&quot;telegramHref&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;https://t.me/venicepeace&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  rootRef = React.createRef();
+  demoRef = React.createRef();
+  demoFrame = React.createRef();
+  chatRef = React.createRef();
+  chatFrame = React.createRef();
+  state = { demoOn: false };
+  componentDidMount() { this.playLetter(); this.startLive(); this.watchDemo(); }
+  componentWillUnmount() { (this.letterT || []).forEach(clearTimeout); clearInterval(this.tLive); (this.ios || []).forEach(io => io && io.disconnect()); window.removeEventListener('message', this.onMsg); }
+  startLive() {
+    let n = 0;
+    const go = () => { const r = this.rootRef.current; if (window.F8Live && r && document.readyState === 'complete' && r.getBoundingClientRect().height > window.innerHeight * 1.5) { requestAnimationFrame(() => requestAnimationFrame(() => window.F8Live.init(r))); return true; } return false; };
+    if (!go()) this.tLive = setInterval(() => { if (go() || ++n > 150) clearInterval(this.tLive); }, 100);
+  }
+  watchDemo() {
+    this.demos = [{ wrap: this.demoRef, frame: this.demoFrame }, { wrap: this.chatRef, frame: this.chatFrame }];
+    this.onMsg = e => { if (e.data !== 'f8-demo-ready') return; this.demos.forEach(d => { const f = d.frame.current; if (f && f.contentWindow === e.source) { d.ready = true; this.kick(d); } }); };
+    window.addEventListener('message', this.onMsg);
+    const load = () => this.setState({ demoOn: true });
+    if (document.readyState === 'complete') setTimeout(load, 300); else window.addEventListener('load', () => setTimeout(load, 300), { once: true });
+    this.ios = this.demos.map(d => {
+      const el = d.wrap.current;
+      if (!el || !('IntersectionObserver' in window)) { d.want = true; return null; }
+      const io = new IntersectionObserver(es => { if (es.some(e => e.intersectionRatio >= 0.6)) { d.want = true; this.kick(d); io.disconnect(); } }, { threshold: [0.6] });
+      io.observe(el); return io;
+    });
+  }
+  kick(d) {
+    const fr = d.frame.current;
+    if (d.want && d.ready && !d.started && fr && fr.contentWindow) { d.started = true; fr.contentWindow.postMessage('f8-demo-start', '*'); }
+  }
+
+  playLetter() {
+    const r = this.rootRef.current; if (!r || r.__letter) return; r.__letter = true;
+    const bs = [...r.querySelectorAll('[data-bubble]')], cta0 = r.querySelector('[data-letter-cta]');
+    if (!bs.length || !('IntersectionObserver' in window) || (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) { bs.forEach(b => { b.style.opacity = '1'; }); if (cta0) cta0.style.opacity = '1'; return; }
+    const box = bs[0].parentElement, row = box.parentElement, wrap = row.parentElement, st = r.querySelector('[data-letter-status]'), cta = r.querySelector('[data-letter-cta]');
+    const role = st ? st.textContent : '';
+    wrap.style.minHeight = wrap.offsetHeight + 'px';
+    const cs = getComputedStyle(bs[0]);
+    bs.forEach(b => Object.assign(b.style, { display: 'none', opacity: '0', transform: 'translateY(10px)', transition: 'opacity .5s ease-out, transform .5s cubic-bezier(.2,.7,.3,1)' }));
+    if (cta) Object.assign(cta.style, { opacity: '0', transform: 'translateY(8px)', transition: 'opacity .6s ease-out, transform .6s ease-out' });
+    const ty = document.createElement('div');
+    Object.assign(ty.style, { alignSelf: 'flex-start', display: 'none', gap: '5px', alignItems: 'center', background: '#fff', padding: cs.padding, borderRadius: '18px 18px 18px 4px', height: cs.lineHeight, boxSizing: 'content-box' });
+    for (let i = 0; i < 3; i++) { const d = document.createElement('span'); Object.assign(d.style, { width: '7px', height: '7px', borderRadius: '50%', background: '#8f8f8f', display: 'block' }); ty.appendChild(d); d.animate && d.animate([{ opacity: .3, transform: 'translateY(0)' }, { opacity: 1, transform: 'translateY(-3px)' }, { opacity: .3, transform: 'translateY(0)' }], { duration: 900, iterations: Infinity, delay: i * 150 }); }
+    box.insertBefore(ty, bs[0]); ty.style.display = 'flex'; ty.style.opacity = '0';
+    this.letterT = []; let t = 800; const T = (ms, f) => this.letterT.push(setTimeout(f, ms));
+    bs.forEach(b => {
+      const dur = Math.max(1100, Math.min(2400, b.textContent.length * 14));
+      T(t, () => { box.insertBefore(ty, b); ty.style.display = 'flex'; ty.style.opacity = '1'; if (st) { st.textContent = 'печатает…'; st.style.color = '#7a6400'; } });
+      t += dur;
+      T(t, () => { ty.style.display = 'none'; b.style.display = ''; requestAnimationFrame(() => requestAnimationFrame(() => { b.style.opacity = '1'; b.style.transform = ''; })); if (st) { st.textContent = role; st.style.color = ''; } });
+      t += 800;
+    });
+    T(t + 500, () => { ty.remove(); if (cta) { cta.style.opacity = '1'; cta.style.transform = ''; const a = cta.firstElementChild; a && a.animate && a.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(6px)' }, { transform: 'translateY(0)' }], { duration: 1600, iterations: Infinity, easing: 'ease-in-out', delay: 400 }); } });
+  }
+  copyLink(url, key) {
+    const done = () => { this.setState({ copied: key }); clearTimeout(this.tCopy); this.tCopy = setTimeout(() => this.setState({ copied: null }), 2500); };
+    const fb = () => { const ta = document.createElement('textarea'); ta.value = url; ta.setAttribute('readonly', ''); ta.style.cssText = 'position:fixed;top:0;left:0;opacity:0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); } catch (e) {} ta.remove(); done(); };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(done, fb); else fb();
+  }
+  renderVals() {
+    const G = { bg: '#e9f6ee', fg: '#1f8f45' }, R = { bg: '#fdecec', fg: '#d4373a' };
+    return {
+      copySummary: () => this.copyLink('https://venicepeace.github.io/ai-reports.github.io/', 'summary'), copyChat: () => this.copyLink('https://venicepeace.github.io/ai-assistant.github.io/', 'chat'),
+      copySummaryLabel: this.state.copied === 'summary' ? 'Ссылка скопирована' : 'Скопировать ссылку', copyChatLabel: this.state.copied === 'chat' ? 'Ссылка скопирована' : 'Скопировать ссылку',
+      rootRef: this.rootRef, demoRef: this.demoRef, demoFrame: this.demoFrame, chatRef: this.chatRef, chatFrame: this.chatFrame, demoOn: this.state.demoOn,
+      logos: [
+        { name: 'Crystal Palace', src: 'assets/clients/crystal-palace.png' },
+        { name: 'Southampton', src: 'assets/clients/southampton.png' },
+        { name: 'Burnley', src: 'assets/clients/burnley.png' },
+        { name: 'Birmingham', src: 'assets/clients/birmingham.png' },
+        { name: 'Euroleague Basketball', src: 'assets/clients/euroleague.png' },
+        { name: 'The Open', src: 'assets/clients/the-open.png' },
+        { name: 'Freedom QJ League', src: 'assets/clients/freedom-qj.png' },
+        { name: 'QOFA', src: 'assets/clients/qofa.png' }
+      ],
+      digest: [
+        { label: 'Рост', name: 'Волков Д.', meta: 'Сокол 2008 · ПЗ', text: 'xA за 90 минут вырос вдвое за месяц, с 0,11 до 0,23. Лучший показатель среди ПЗ 2008 г. р.', bg: G.bg, fg: G.fg, border: '1px solid transparent' },
+        { label: 'Спад', name: 'Смирнов А.', meta: 'Сокол 2008 · ПЗ', text: 'Дистанция и спринты ниже своей нормы 5 матчей подряд (−18%). Стоит посмотреть нагрузку за последние недели.', bg: R.bg, fg: R.fg, border: '1px solid transparent' },
+        { label: 'На контроле', name: 'Козлов Р.', meta: 'Заря 2007 · ЗЩ', text: 'Точность передач −15% в выездных матчах: 71% против 84% дома. Стоит посмотреть выездные матчи.', bg: '#f6f6f6', fg: '#0d0d0d', border: '1.5px solid #0d0d0d' }
+      ],
+      steps: [
+        { n: '1', text: 'Встречаемся раз-два: какие данные смотрим и кому это должно помогать' },
+        { n: '2', text: 'Подключаем данные к ИИ-ассистенту, люди пробуют его в работе' },
+        { n: '3', text: 'Смотрим, чем пользуются, и решаем, идти ли дальше' }
+      ],
+      pilotSteps: [
+        { k: 'Вариант 1', term: 'пилот от 2–3 недель', title: 'ИИ-ассистент поверх системы', bg: '#0d0d0d', fg: '#fff', muted: '#8f8f8f', line: '#333',
+          items: ['Первая неделя: разбираемся в системе и данных', 'Подключаем LLM по MCP: GigaChat, YandexGPT или модель, которую допускает служба безопасности', 'Участвуют 2–3 человека из одной команды или возрастной группы', 'Даём готовые примеры запросов, чтобы люди сразу начали пользоваться', 'В конце смотрим, чем пользовались, и решаем, расширять ли'] },
+        { k: 'Вариант 2', term: 'сроки и стоимость оцениваются отдельно', title: 'ИИ внутри продукта', bg: '#ffd400', fg: '#0d0d0d', muted: '#7a6400', line: 'rgba(13,13,13,0.2)',
+          items: ['Вместе определяем, какие сценарии нужны клубу и кому: сводка, объяснения, дайджест руководству', 'Проектируем и встраиваем их в интерфейс системы', 'Если до этого был вариант 1, берём сценарии из реального использования'] }
+      ],
+      telegramHref: this.props.telegramHref ?? 'https://t.me/venicepeace'
+    };
+  }
+}
+</script>
+</body>
+</html>
